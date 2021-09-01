@@ -1,9 +1,9 @@
 # Summary
 
-# Camera *(abstract class)*
+# Camera
 
-# OrthographicCamera *(class : [Camera](https://github.com/angeluriot/Dimension3D/wiki/Cameras#camera-abstract-class))*
+# OrthographicCamera
 
-# PerspectiveCamera *(class : [Camera](https://github.com/angeluriot/Dimension3D/wiki/Cameras#camera-abstract-class))*
+# PerspectiveCamera
 
-# Camera2D *(class)*
+# Camera2D
