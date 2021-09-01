@@ -1,6 +1,8 @@
 Welcome to the **Dimension3D wiki**!
 
-**[This wiki](https://github.com/angeluriot/Dimension3D/wiki)** serves as a **documentation** for the **library**, you will find information on all **classes** and **functions**.<br>I advise you to read **[this page](https://github.com/angeluriot/Dimension3D/wiki)** and the description of each **class** before starting to use the library.<br>You can post an **[issue](https://github.com/angeluriot/Dimension3D/issues)** in case of problem.
+**[This wiki](https://github.com/angeluriot/Dimension3D/wiki)** serves as a **documentation** for the **library**, you will find information on all **classes** and **functions**. I advise you to read **[this page](https://github.com/angeluriot/Dimension3D/wiki)** and the description of each **class** before starting to use the library. Warning! In this documentation, all the `dim::` are intentionally omitted for clarity.
+
+You can post an **[issue](https://github.com/angeluriot/Dimension3D/issues)** in case of problem.
 
 Good luck!
 
