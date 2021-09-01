@@ -1,15 +1,59 @@
-Welcome to the Dimension3D wiki!
+Welcome to the **Dimension3D wiki**!
+
+**[This wiki](https://github.com/angeluriot/Dimension3D/wiki)** serves as a **documentation** for the **library**, you will find information on all **classes** and **functions**.<br>I advise you to read **[this page](https://github.com/angeluriot/Dimension3D/wiki)** and the description of each **class** before starting to use the library.<br>You can post an **[issue](https://github.com/angeluriot/Dimension3D/issues)** in case of problem.
+
+Good luck!
 
 # Summary
 
 * **[Home](https://github.com/angeluriot/Dimension3D/wiki)**
 	* [Summary](https://github.com/angeluriot/Dimension3D/wiki#summary)
 	* [Main structure](https://github.com/angeluriot/Dimension3D/wiki#main-structure)
+
 * **[3D objects](https://github.com/angeluriot/Dimension3D/wiki/3D-objects)**
-	* [Material](https://github.com/angeluriot/Dimension3D/wiki/3D-objects#material)
-	* [Mesh](https://github.com/angeluriot/Dimension3D/wiki/3D-objects#mesh)
-	* [Object](https://github.com/angeluriot/Dimension3D/wiki/3D-objects#object)
+	* [Material](https://github.com/angeluriot/Dimension3D/wiki/3D-objects#material) *(class)*
+	* [Mesh](https://github.com/angeluriot/Dimension3D/wiki/3D-objects#mesh) *(class)*
+	* [Object](https://github.com/angeluriot/Dimension3D/wiki/3D-objects#object) *(class)*
+
 * **[Cameras](https://github.com/angeluriot/Dimension3D/wiki/Cameras)**
+	* [Camera](https://github.com/angeluriot/Dimension3D/wiki/Cameras#camera) *(abstract class)*
+	* [OrthographicCamera](https://github.com/angeluriot/Dimension3D/wiki/Cameras#orthographiccamera) *(class : [Camera](https://github.com/angeluriot/Dimension3D/wiki/Cameras#camera))*
+	* [PerspectiveCamera](https://github.com/angeluriot/Dimension3D/wiki/Cameras#perspectivecamera) *(class : [Camera](https://github.com/angeluriot/Dimension3D/wiki/Cameras#camera))*
+	* [Camera2D](https://github.com/angeluriot/Dimension3D/wiki/Cameras#camera2d) *(class)*
+
+* **[Controllers](https://github.com/angeluriot/Dimension3D/wiki/Controllers)**
+	* [Controller](https://github.com/angeluriot/Dimension3D/wiki/Controllers#controller) *(abstract class)*
+	* [OrbitController](https://github.com/angeluriot/Dimension3D/wiki/Controllers#orbitcontroller) *(class : [Controller](https://github.com/angeluriot/Dimension3D/wiki/Controllers#controller))*
+	* [DragController](https://github.com/angeluriot/Dimension3D/wiki/Controllers#dragcontroller) *(class : [Controller](https://github.com/angeluriot/Dimension3D/wiki/Controllers#controller))*
+	* [FlyController](https://github.com/angeluriot/Dimension3D/wiki/Controllers#flycontroller) *(class : [Controller](https://github.com/angeluriot/Dimension3D/wiki/Controllers#controller))*
+
+* **[Lights](https://github.com/angeluriot/Dimension3D/wiki/Lights)**
+	* [Light](https://github.com/angeluriot/Dimension3D/wiki/Lights#light) *(abstract class)*
+	* [AmbientLight](https://github.com/angeluriot/Dimension3D/wiki/Lights#ambientlight) *(class : [Light](https://github.com/angeluriot/Dimension3D/wiki/Lights#light))*
+	* [DirectionalLight](https://github.com/angeluriot/Dimension3D/wiki/Lights#directionallight) *(class : [Light](https://github.com/angeluriot/Dimension3D/wiki/Lights#light))*
+	* [PointLight](https://github.com/angeluriot/Dimension3D/wiki/Lights#pointlight) *(class : [Light](https://github.com/angeluriot/Dimension3D/wiki/Lights#light))*
+
+* **[OpenGL objects](https://github.com/angeluriot/Dimension3D/wiki/OpenGL-objects)**
+	* [Shader](https://github.com/angeluriot/Dimension3D/wiki/OpenGL-objects#shader) *(class)*
+	* [FrameBuffer](https://github.com/angeluriot/Dimension3D/wiki/OpenGL-objects#framebuffer) *(class)*
+	* [Texture](https://github.com/angeluriot/Dimension3D/wiki/OpenGL-objects#texture) *(class)*
+	* [VertexBuffer](https://github.com/angeluriot/Dimension3D/wiki/OpenGL-objects#vertexbuffer) *(class)*
+
+* **[Utils](https://github.com/angeluriot/Dimension3D/wiki/Utils)**
+	* [Color](https://github.com/angeluriot/Dimension3D/wiki/Utils#color) *(class)*
+	* [Utility functions](https://github.com/angeluriot/Dimension3D/wiki/Utils#utility-functions) *(functions)*
+
+* **[Vectors](https://github.com/angeluriot/Dimension3D/wiki/Vectors)**
+	* [Vector2](https://github.com/angeluriot/Dimension3D/wiki/Vectors#vector2) *(class)*
+	* [Vector3](https://github.com/angeluriot/Dimension3D/wiki/Vectors#vector3) *(class)*
+	* [Vector4](https://github.com/angeluriot/Dimension3D/wiki/Vectors#vector4) *(class)*
+	* [Vector2int](https://github.com/angeluriot/Dimension3D/wiki/Vectors#vector2int) *(class)*
+	* [Vector3int](https://github.com/angeluriot/Dimension3D/wiki/Vectors#vector3int) *(class)*
+	* [Vector4int](https://github.com/angeluriot/Dimension3D/wiki/Vectors#vector4int) *(class)*
+
+* **[Windows](https://github.com/angeluriot/Dimension3D/wiki/Windows)**
+	* [Scene](https://github.com/angeluriot/Dimension3D/wiki/Windows#scene) *(class)*
+	* [Window](https://github.com/angeluriot/Dimension3D/wiki/Windows#window) *(static class)*
 
 # Main structure
 
