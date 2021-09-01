@@ -1,7 +1,7 @@
 # Summary
 
-# Material (class)
+# Material *(class)*
 
-# Mesh (class)
+# Mesh *(class)*
 
-# Object (class)
+# Object *(class)*
