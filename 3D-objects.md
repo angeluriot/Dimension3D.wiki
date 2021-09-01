@@ -1,8 +1,4 @@
-# Summary
-
-* [Material](https://github.com/angeluriot/Dimension3D/wiki/3D-objects#material) *(class)*
-* [Mesh](https://github.com/angeluriot/Dimension3D/wiki/3D-objects#mesh) *(class)*
-* [Object](https://github.com/angeluriot/Dimension3D/wiki/3D-objects#object) *(class)*
+This section contains the class **[Object](https://github.com/angeluriot/Dimension3D/wiki/3D-objects#object)** and two related classes : **[Material](https://github.com/angeluriot/Dimension3D/wiki/3D-objects#material)** and **[Mesh](https://github.com/angeluriot/Dimension3D/wiki/3D-objects#mesh)**.
 
 # Material
 
