@@ -163,9 +163,9 @@ This **class** represents a 3D model with all the data necessary for the correct
 ***
 
 ```cpp
-std::vector<Vector3> positions;
-std::vector<Vector3> normals;
-std::vector<Vector2> texcoords;
+std::vector<Vector3> positions; // The positions data of the mesh.
+std::vector<Vector3> normals;   // The normals data of the mesh.
+std::vector<Vector2> texcoords; // The texture coordinates data of the mesh.
 ```
 
 The **positions**, the **normals** and the **texture coordinates** are in **public**.
@@ -173,17 +173,17 @@ The **positions**, the **normals** and the **texture coordinates** are in **publ
 ***
 
 ```cpp
-static const Mesh circle_64;
-static const Mesh empty_circle_64;
-static const Mesh cone_64;
-static const Mesh cube;
-static const Mesh empty_cube;
-static const Mesh cylinder_64;
-static const Mesh null;
-static const Mesh sphere_64;
-static const Mesh square;
-static const Mesh empty_square;
-static const Mesh screen;
+static const Mesh circle_64;       // A circle with 64 edges.
+static const Mesh empty_circle_64; // An empty circle with 64 edges.
+static const Mesh cone_64;         // A cone with 64 latitudes.
+static const Mesh cube;            // A cube.
+static const Mesh empty_cube;      // An empty cube.
+static const Mesh cylinder_64;     // A cylinder with 64 latitudes.
+static const Mesh null;	           // An empty mesh.
+static const Mesh sphere_64;       // A sphere with 64 latitudes and longitudes.
+static const Mesh square;          // A square.
+static const Mesh empty_square;    // An empty square.
+static const Mesh screen;          // A shape that take all the screen for post processing shaders.
 ```
 
 There are several meshes already created that you can use.
