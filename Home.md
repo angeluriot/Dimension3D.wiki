@@ -57,11 +57,35 @@ Good luck!
 	* [Scene](https://github.com/angeluriot/Dimension3D/wiki/Windows#scene) *(class)*
 	* [Window](https://github.com/angeluriot/Dimension3D/wiki/Windows#window) *(static class)*
 
-# Main structure
+# General
 
 The library only manages one real window (represented by the static class **[Window](https://github.com/angeluriot/Dimension3D/wiki/Windows#window)**), but it can contain several ImGui windows and "*scenes*" (ImGui windows designed to display graphics content) represented by the class **[Scene](https://github.com/angeluriot/Dimension3D/wiki/Windows#scene)**. You can also display graphics content directly on the main window.
 
-A lot of classes have a static container to store class instances like **[FrameBuffer](https://github.com/angeluriot/Dimension3D/wiki/OpenGL-objects#framebuffer)**, **[Shader](https://github.com/angeluriot/Dimension3D/wiki/OpenGL-objects#shader)**, **[Texture](https://github.com/angeluriot/Dimension3D/wiki/OpenGL-objects#texture)** or **[Scene](https://github.com/angeluriot/Dimension3D/wiki/Windows#scene)**, I recommend using them because it's more convenient.
+A lot of classes have a static container to store class instances (like **[FrameBuffer](https://github.com/angeluriot/Dimension3D/wiki/OpenGL-objects#framebuffer)**, **[Shader](https://github.com/angeluriot/Dimension3D/wiki/OpenGL-objects#shader)**, **[Texture](https://github.com/angeluriot/Dimension3D/wiki/OpenGL-objects#texture)** or **[Scene](https://github.com/angeluriot/Dimension3D/wiki/Windows#scene)**), I recommend using them because it's more convenient.
+
+OpenGL objects (like **[Shader](https://github.com/angeluriot/Dimension3D/wiki/OpenGL-objects#shader)**, **[FrameBuffer](https://github.com/angeluriot/Dimension3D/wiki/OpenGL-objects#framebuffer)**, **[Texture](https://github.com/angeluriot/Dimension3D/wiki/OpenGL-objects#texture)** or **[VertexBuffer](https://github.com/angeluriot/Dimension3D/wiki/OpenGL-objects#vertexbuffer)**) need to be binded and unbided. Other objects (likes **[Object](https://github.com/angeluriot/Dimension3D/wiki/3D-objects#object)**, **[Scene](https://github.com/angeluriot/Dimension3D/wiki/Windows#scene)** or **[Window](https://github.com/angeluriot/Dimension3D/wiki/Windows#window)**) can be binded for optimization but it is not essential.
+
+There is a **default shader** that takes the data with certain names, and the **[Object](https://github.com/angeluriot/Dimension3D/wiki/3D-objects#object)** sends its data with the same names. If you want to replace only one of the two (use a custom **[VertexBuffer](https://github.com/angeluriot/Dimension3D/wiki/OpenGL-objects#vertexbuffer)** with the default shader or an **[Object](https://github.com/angeluriot/Dimension3D/wiki/3D-objects#object)** with a custom shader), here is the name of the different data :
+
+* **Attributes :**
+	* a_position *(vec3)*
+	* a_normal *(vec3)*
+	* a_texcoord *(vec2)*
+* **Uniforms :**
+	* Object :
+		* u_model *(mat4)*
+		* u_normals_model *(mat3)*
+		* u_material *(Material)*
+		* u_texture *(Texture)*
+		* u_textured *(int)*
+	* Camera :
+		* u_mvp *(mat4)*
+		* u_camera *(vec3)*
+	* Lights :
+		* u_lights *(Light[10])*
+		* u_nb_lights *(int)*
+
+# Main structure
 
 To work correctly, your **main.cpp** code must keep this structure :
 
