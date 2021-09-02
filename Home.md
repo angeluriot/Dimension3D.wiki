@@ -10,6 +10,7 @@ Good luck!
 
 * **[Home](https://github.com/angeluriot/Dimension3D/wiki)**
 	* [Summary](https://github.com/angeluriot/Dimension3D/wiki#summary)
+	* [General](https://github.com/angeluriot/Dimension3D/wiki#general)
 	* [Main structure](https://github.com/angeluriot/Dimension3D/wiki#main-structure)
 
 * **[3D objects](https://github.com/angeluriot/Dimension3D/wiki/3D-objects)**
