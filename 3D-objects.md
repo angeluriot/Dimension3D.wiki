@@ -1,7 +1,6 @@
 This section contains the class **[Object](https://github.com/angeluriot/Dimension3D/wiki/3D-objects#object)** and two related classes : **[Material](https://github.com/angeluriot/Dimension3D/wiki/3D-objects#material)** and **[Mesh](https://github.com/angeluriot/Dimension3D/wiki/3D-objects#mesh)**.
 
 <br>
-<br>
 
 # Material
 
@@ -155,7 +154,6 @@ Set if the material should interact with light.
 
 ***
 
-<br>
 <br>
 
 # Mesh
@@ -362,7 +360,6 @@ Construct a shape that takes all the screen for post processing shaders.
 
 ***
 
-<br>
 <br>
 
 # Object
