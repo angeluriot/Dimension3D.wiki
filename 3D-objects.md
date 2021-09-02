@@ -7,17 +7,6 @@ This **class** represents how the light behaves on the object in the Phong illum
 ***
 
 ```cpp
-Material(const Material& other);
-```
-Construct a new material from another.
-
-* **Parameters :**
-
-	* **other :** the reference material
-
-***
-
-```cpp
 Material(const Color& color = Color(0.f, 0.f, 0.f, 0.f));
 ```
 Construct a new material that do not interact with light.
@@ -40,19 +29,6 @@ Construct a new material that interact with light.
 	* **diffuse :** the Phong diffuse opacity
 	* **specular :** the Phong specular opacity
 	* **shininess :** the shininess of the object
-
-***
-
-```cpp
-Material& operator=(const Material& other);
-```
-Copy the data of another material.
-
-* **Parameters :**
-
-	* **other :** the material to copy
-
-* **Return :** a reference to the material
 
 ***
 
@@ -176,6 +152,216 @@ Set if the material should interact with light.
 
 ***
 
+<br>
+<br>
+<br>
+
 # Mesh
+
+This **class** represents a 3D model with all the data necessary for the correct display of the shape : **positions**, **normals** and **texture coordinates**.
+
+***
+
+```cpp
+std::vector<Vector3> positions;
+std::vector<Vector3> normals;
+std::vector<Vector2> texcoords;
+```
+
+The **positions**, the **normals** and the **texture coordinates** are in **public**.
+
+***
+
+```cpp
+static const Mesh circle_64;
+static const Mesh empty_circle_64;
+static const Mesh cone_64;
+static const Mesh cube;
+static const Mesh empty_cube;
+static const Mesh cylinder_64;
+static const Mesh null;
+static const Mesh sphere_64;
+static const Mesh square;
+static const Mesh empty_square;
+static const Mesh screen;
+```
+
+There are several meshes already created that you can use.
+
+***
+
+```cpp
+Mesh();
+```
+Construct a new empty mesh.
+
+***
+
+```cpp
+unsigned int get_data_size() const;
+```
+Give the size of all the mesh data.
+
+* **Return :** the size of all the mesh data
+
+***
+
+```cpp
+unsigned int get_positions_size() const;
+```
+Give the size of the positions data.
+
+* **Return :** the size of the positions data
+
+***
+
+```cpp
+unsigned int get_normals_size() const;
+```
+Give the size of the normals data.
+
+* **Return :** the size of the normals data
+
+***
+
+```cpp
+unsigned int get_texcoords_size() const;
+```
+Give the size of the texcoords data.
+
+* **Return :** the size of the texcoords data
+
+***
+
+```cpp
+unsigned int get_nb_vertices() const;
+```
+Give the number of vertices in the mesh.
+
+* **Return :** the number of vertices in the mesh
+
+***
+
+```cpp
+void clear();
+```
+Empty the mesh.
+
+***
+
+```cpp
+static Mesh Circle(unsigned int nb_edges);
+```
+Construct a new circle mesh.
+
+* **Parameters :**
+
+	* **nb_edges :** the number of edges
+
+* **Return :** the new circle mesh
+
+***
+
+```cpp
+static Mesh EmptyCircle(unsigned int nb_edges);
+```
+Construct a new empty circle mesh.
+
+* **Parameters :**
+
+	* **nb_edges :** the number of edges
+
+* **Return :** the new empty circle mesh
+
+***
+
+```cpp
+static Mesh Cone(unsigned int nb_latitudes);
+```
+Construct a new cone mesh.
+
+* **Parameters :**
+
+	* **nb_latitudes :** the number of latitudes
+
+* **Return :** the new cone mesh
+
+***
+
+```cpp
+static Mesh Cube();
+```
+Construct a new cube mesh.
+
+* **Return :** the a new cube mesh
+
+***
+
+```cpp
+static Mesh EmptyCube();
+```
+Construct a new empty cube mesh.
+
+* **Return :** the a new empty cube mesh
+
+***
+
+```cpp
+static Mesh Cylinder(unsigned int nb_latitudes);
+```
+Construct a new cylinder mesh.
+
+* **Parameters :**
+
+	* **nb_latitudes :** the number of latitudes
+
+* **Return :** the new cylinder mesh
+
+***
+
+```cpp
+static Mesh Sphere(unsigned int nb_latitudes, unsigned int nb_longitudes);
+```
+Construct a new sphere mesh.
+
+* **Parameters :**
+
+	* **nb_latitudes :** the number of latitudes
+	* **nb_longitudes :** the number of longitudes
+
+* **Return :** the new sphere mesh
+
+***
+
+```cpp
+static Mesh Square();
+```
+Construct a new square mesh.
+
+* **Return :** the new square mesh
+
+***
+
+```cpp
+static Mesh EmptySquare();
+```
+Construct a new empty square mesh.
+
+* **Return :** the new empty square mesh
+
+***
+
+```cpp
+static Mesh Screen();
+```
+Construct a shape that take all the screen for post processing shaders.
+
+* **Return :** the screen shape
+
+***
+
+<br>
+<br>
+<br>
 
 # Object
