@@ -1,5 +1,8 @@
 This section contains the class **[Object](https://github.com/angeluriot/Dimension3D/wiki/3D-objects#object)** and two related classes : **[Material](https://github.com/angeluriot/Dimension3D/wiki/3D-objects#material)** and **[Mesh](https://github.com/angeluriot/Dimension3D/wiki/3D-objects#mesh)**.
 
+<br>
+<br>
+
 # Material
 
 This **class** represents how the light behaves on the object in the Phong illumination, it contains the color of the object and 4 other variables : The first 3 (**ambient**, **diffuse** and **specular**) define the opacity of the 3 parts of the Phong illumination, and the last variable is the **shininess** that defines the size and the smoothness of the reflection. *(more information on **[Wikipedia](https://en.wikipedia.org/wiki/Phong_reflection_model)**)*
@@ -9,7 +12,7 @@ This **class** represents how the light behaves on the object in the Phong illum
 ```cpp
 Material(const Color& color = Color(0.f, 0.f, 0.f, 0.f));
 ```
-Construct a new material that do not interact with light.
+Construct a new material that does not interact with light.
 
 * **Parameters :**
 
@@ -20,7 +23,7 @@ Construct a new material that do not interact with light.
 ```cpp
 Material(const Color& color, float ambient, float diffuse, float specular, float shininess);
 ```
-Construct a new material that interact with light.
+Construct a new material that interacts with light.
 
 * **Parameters :**
 
@@ -135,9 +138,9 @@ Change the shininess of the material.
 ```cpp
 bool is_illuminated() const;
 ```
-Indicates if the material interact with light.
+Indicates if the material interacts with light.
 
-* **Return :** true if the material interact with light, false otherwise
+* **Return :** true if the material interacts with light, false otherwise
 
 ***
 
@@ -152,7 +155,6 @@ Set if the material should interact with light.
 
 ***
 
-<br>
 <br>
 <br>
 
@@ -183,7 +185,7 @@ static const Mesh null;	           // An empty mesh.
 static const Mesh sphere_64;       // A sphere with 64 latitudes and longitudes.
 static const Mesh square;          // A square.
 static const Mesh empty_square;    // An empty square.
-static const Mesh screen;          // A shape that take all the screen for post processing shaders.
+static const Mesh screen;          // A shape that takes all the screen for post processing shaders.
 ```
 
 There are several meshes already created that you can use.
@@ -354,7 +356,7 @@ Construct a new empty square mesh.
 ```cpp
 static Mesh Screen();
 ```
-Construct a shape that take all the screen for post processing shaders.
+Construct a shape that takes all the screen for post processing shaders.
 
 * **Return :** the screen shape
 
@@ -362,6 +364,6 @@ Construct a shape that take all the screen for post processing shaders.
 
 <br>
 <br>
-<br>
 
 # Object
+
