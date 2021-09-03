@@ -45,7 +45,7 @@ This **class** represents a 3D model with all the data necessary for the correct
 <br><br>
 # Object
 
-This **class** represents a 3D object.
+This **class** represents a 3D object, it can be binded for optimization but it is not essential.
 <br><br>
 * **Attributes :**
 
