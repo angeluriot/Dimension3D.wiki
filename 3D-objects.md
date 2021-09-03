@@ -40,144 +40,27 @@ This **class** represents a 3D model with all the data necessary for the correct
 * **Functions :**
 
 	* Functions giving the size of each part of the mesh *(useful for OpenGL functions)*.
-	* A **clear** function that empty the mesh.
+	* A `clear` function that empty the mesh.
 	* Static functions working as constructors for the default shapes *(spheres, cones, cylinders...)*.
 <br><br>
 # Object
 
-This **class** represents a 3D object, it can be binded for optimization but it is not essential.
+This **class** represents a 3D object.
+<br><br>
+* **Attributes :**
 
-***
+	* **mesh** *(**[Mesh](https://github.com/angeluriot/Dimension3D/wiki/3D-objects#mesh)**)* **:** The mesh of the object. *(Be careful, if you change the **mesh** directly you must use the* `update_mesh` *function to apply the modifications)*
+	* **material** *(**[Material](https://github.com/angeluriot/Dimension3D/wiki/3D-objects#material)**)* **:** The material of the object.
 
-```cpp
-Mesh     mesh;     // The mesh of the object.
-Material material; // The material of the object.
-```
+* **Constructors :**
 
-The **mesh** and the **material** are in **public**. Be careful, if you change the **mesh** directly you must use the `update_mesh` function to apply the modifications.
+	* You can specify the mesh and the material of the object.
 
-***
+* **Functions :**
 
-```cpp
-Object();
-```
-Construct a new object *(not valid)*.
-
-***
-
-```cpp
-Object(const Mesh& mesh, const Material& material = Material(Color::white, 0.1f, 0.5f, 0.4f, 50.f));
-```
-Construct a new object.
-
-* **Parameters :**
-
-	* **mesh :** the mesh of the object
-	* **material :** the material of the object
-
-***
-
-```cpp
-void create(const Mesh& mesh, const Material& material = Material(Color::white, 0.1f, 0.5f, 0.4f, 50.f));
-```
-Initialize an already constructed object.
-
-* **Parameters :**
-
-	* **mesh :** the mesh of the object
-	* **material :** the material of the object
-
-***
-
-```cpp
-void set_shader(const std::string& shader_name);
-```
-Change the shader *(initially it is the **default shader**)*.
-
-* **Parameters :**
-
-	* **shader_name :** the name of the new shader
-
-***
-
-```cpp
-void set_shader(const Shader& shader);
-```
-Change the shader *(initially it is the **default shader**)*.
-
-* **Parameters :**
-
-	* **shader :** the new shader
-
-***
-
-```cpp
-Shader get_shader() const;
-```
-Give the shader of the object.
-
-* **Return :** the shader of the object
-
-***
-
-```cpp
-void set_texture(const std::string& texture_name);
-```
-Change the texture of the object.
-
-* **Parameters :**
-
-	* **texture_name :** the name of the new texture
-
-***
-
-```cpp
-void set_texture(const Texture& texture);
-```
-Change the texture of the object.
-
-* **Parameters :**
-
-	* **texture :** the new texture
-
-***
-
-```cpp
-void remove_texture();
-```
-Remove the texture of the object.
-
-***
-
-```cpp
-Texture get_texture() const;
-```
-Give the texture of the object.
-
-* **Return :** the texture of the object
-
-***
-
-```cpp
-void set_mesh(const Mesh& mesh, dim::DataType data_sent = dim::DataType::All);
-```
-Change the mesh of the object and send the new mesh to the shader.
-
-* **Parameters :**
-
-	* **mesh :** the new mesh
-	* **data_sent :** the types of data to send *(you can use the* `|` *operator)*
-
-***
-
-```cpp
-void update_mesh(dim::DataType data_sent = dim::DataType::All);
-```
-Send the mesh to the shader.
-
-* **Parameters :**
-
-	* **data_sent :** the types of data to send *(you can use the* `|` *operator)*
-
-***
-
+	* You can use `bind` and `unbind` for optimization but it is not essential.
+	* The `create` function is usefull to initialize an already constructed object.
+	* You can change the **shader** (initially it is the default shader).
+	* You can add a **texture** to the object.
+	* The `set_mesh` function allows to change the **mesh** and update it directly.
+	* You can get and set the **position**, the **size**, the **rotation** and the **thickness of the borders** of the object.
