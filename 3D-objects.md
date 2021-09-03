@@ -19,23 +19,23 @@ This **class** represents a 3D model with all the data necessary for the correct
 <br><br>
 * **Attributes :**
 
-	* **positions** *(**[Vector3](https://github.com/angeluriot/Dimension3D/wiki/Vectors#vector3)** array)* **:** The positions data of the mesh.
-	* **normals** *(**[Vector3](https://github.com/angeluriot/Dimension3D/wiki/Vectors#vector3)** array)* **:** The normals data of the mesh.
-	* **texcoords** *(**[Vector2](https://github.com/angeluriot/Dimension3D/wiki/Vectors#vector2)** array)* **:** The texture data of the mesh.
+	* `positions` *(**[Vector3](https://github.com/angeluriot/Dimension3D/wiki/Vectors#vector3)** array)* **:** The positions data of the mesh.
+	* `normals` *(**[Vector3](https://github.com/angeluriot/Dimension3D/wiki/Vectors#vector3)** array)* **:** The normals data of the mesh.
+	* `texcoords` *(**[Vector2](https://github.com/angeluriot/Dimension3D/wiki/Vectors#vector2)** array)* **:** The texture data of the mesh.
 
 * **Static variables :**
 
-	* **circle_64** *(**[Mesh](https://github.com/angeluriot/Dimension3D/wiki/3D-objects#mesh)**)* **:** A circle with 64 edges.
-	* **empty_circle_64** *(**[Mesh](https://github.com/angeluriot/Dimension3D/wiki/3D-objects#mesh)**)* **:** An empty circle with 64 edges.
-	* **cone_64** *(**[Mesh](https://github.com/angeluriot/Dimension3D/wiki/3D-objects#mesh)**)* **:** A cone with 64 latitudes.
-	* **cube** *(**[Mesh](https://github.com/angeluriot/Dimension3D/wiki/3D-objects#mesh)**)* **:** A cube.
-	* **empty_cube** *(**[Mesh](https://github.com/angeluriot/Dimension3D/wiki/3D-objects#mesh)**)* **:** An empty cube.
-	* **cylinder_64** *(**[Mesh](https://github.com/angeluriot/Dimension3D/wiki/3D-objects#mesh)**)* **:** A cylinder with 64 latitudes.
-	* **null** *(**[Mesh](https://github.com/angeluriot/Dimension3D/wiki/3D-objects#mesh)**)* **:** An empty mesh.
-	* **sphere_64** *(**[Mesh](https://github.com/angeluriot/Dimension3D/wiki/3D-objects#mesh)**)* **:** A sphere with 64 latitudes and longitudes.
-	* **square** *(**[Mesh](https://github.com/angeluriot/Dimension3D/wiki/3D-objects#mesh)**)* **:** A square.
-	* **empty_square** *(**[Mesh](https://github.com/angeluriot/Dimension3D/wiki/3D-objects#mesh)**)* **:** An empty square.
-	* **screen** *(**[Mesh](https://github.com/angeluriot/Dimension3D/wiki/3D-objects#mesh)**)* **:** A shape that takes all the screen for post processing shaders.
+	* `circle_64` *(**[Mesh](https://github.com/angeluriot/Dimension3D/wiki/3D-objects#mesh)**)* **:** A circle with 64 edges.
+	* `empty_circle_64` *(**[Mesh](https://github.com/angeluriot/Dimension3D/wiki/3D-objects#mesh)**)* **:** An empty circle with 64 edges.
+	* `cone_64` *(**[Mesh](https://github.com/angeluriot/Dimension3D/wiki/3D-objects#mesh)**)* **:** A cone with 64 latitudes.
+	* `cube` *(**[Mesh](https://github.com/angeluriot/Dimension3D/wiki/3D-objects#mesh)**)* **:** A cube.
+	* `empty_cube` *(**[Mesh](https://github.com/angeluriot/Dimension3D/wiki/3D-objects#mesh)**)* **:** An empty cube.
+	* `cylinder_64` *(**[Mesh](https://github.com/angeluriot/Dimension3D/wiki/3D-objects#mesh)**)* **:** A cylinder with 64 latitudes.
+	* `null` *(**[Mesh](https://github.com/angeluriot/Dimension3D/wiki/3D-objects#mesh)**)* **:** An empty mesh.
+	* `sphere_64` *(**[Mesh](https://github.com/angeluriot/Dimension3D/wiki/3D-objects#mesh)**)* **:** A sphere with 64 latitudes and longitudes.
+	* `square` *(**[Mesh](https://github.com/angeluriot/Dimension3D/wiki/3D-objects#mesh)**)* **:** A square.
+	* `empty_square` *(**[Mesh](https://github.com/angeluriot/Dimension3D/wiki/3D-objects#mesh)**)* **:** An empty square.
+	* `screen` *(**[Mesh](https://github.com/angeluriot/Dimension3D/wiki/3D-objects#mesh)**)* **:** A shape that takes all the screen for post processing shaders.
 
 * **Functions :**
 
@@ -49,8 +49,8 @@ This **class** represents a 3D object, it can be binded for optimization but it 
 <br><br>
 * **Attributes :**
 
-	* **mesh** *(**[Mesh](https://github.com/angeluriot/Dimension3D/wiki/3D-objects#mesh)**)* **:** The mesh of the object. *(Be careful, if you change the **mesh** directly you must use the* `update_mesh` *function to apply the modifications)*
-	* **material** *(**[Material](https://github.com/angeluriot/Dimension3D/wiki/3D-objects#material)**)* **:** The material of the object.
+	* `mesh` *(**[Mesh](https://github.com/angeluriot/Dimension3D/wiki/3D-objects#mesh)**)* **:** The mesh of the object. *(Be careful, if you change the **mesh** directly you must use the* `update_mesh` *function to apply the modifications)*
+	* `material` *(**[Material](https://github.com/angeluriot/Dimension3D/wiki/3D-objects#material)**)* **:** The material of the object.
 
 * **Constructors :**
 
