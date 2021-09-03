@@ -69,21 +69,21 @@ OpenGL objects (like **[Shader](https://github.com/angeluriot/Dimension3D/wiki/O
 There is a **default shader** that takes the data with certain names, and the **[Object](https://github.com/angeluriot/Dimension3D/wiki/3D-objects#object)** sends its data with the same names. If you want to replace only one of the two (use a custom **[VertexBuffer](https://github.com/angeluriot/Dimension3D/wiki/OpenGL-objects#vertexbuffer)** with the default shader or an **[Object](https://github.com/angeluriot/Dimension3D/wiki/3D-objects#object)** with a custom shader), here is the name of the different data :
 
 * **Attributes :**
-	* a_position *(vec3)*
-	* a_normal *(vec3)*
-	* a_texcoord *(vec2)*
+	* a_position *(**[Vector3](https://github.com/angeluriot/Dimension3D/wiki/Vectors#vector3)**)*
+	* a_normal *(**[Vector3](https://github.com/angeluriot/Dimension3D/wiki/Vectors#vector3)**)*
+	* a_texcoord *(**[Vector2](https://github.com/angeluriot/Dimension3D/wiki/Vectors#vector2)**)*
 * **Uniforms :**
 	* Object :
 		* u_model *(mat4)*
 		* u_normals_model *(mat3)*
-		* u_material *(Material)*
-		* u_texture *(Texture)*
+		* u_material *(**[Material](https://github.com/angeluriot/Dimension3D/wiki/3D-objects#material)**)*
+		* u_texture *(**[Texture](https://github.com/angeluriot/Dimension3D/wiki/OpenGL-objects#texture)**)*
 		* u_textured *(int)*
 	* Camera :
 		* u_mvp *(mat4)*
-		* u_camera *(vec3)*
+		* u_camera *(**[Vector3](https://github.com/angeluriot/Dimension3D/wiki/Vectors#vector3)**)*
 	* Lights :
-		* u_lights *(Light[10])*
+		* u_lights *(**[Light](https://github.com/angeluriot/Dimension3D/wiki/Lights#light)**[10])*
 		* u_nb_lights *(int)*
 
 # Main structure
