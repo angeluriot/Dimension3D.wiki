@@ -57,3 +57,11 @@ A **derived class** from **[Camera](https://github.com/angeluriot/Dimension3D/wi
 	* You can get the field of view of the camera.
 <br><br>
 # Camera2D
+
+This **class** represents a 2D camera, it is based on the **[View](https://www.sfml-dev.org/documentation/2.5.1/classsf_1_1View.php)** class of **[SFML](https://www.sfml-dev.org/index.php)** but with better control of its properties.
+
+* **Functions :**
+
+	* You can set the **zoom**, the **rotation** and the **position** of the 2D camera.
+	* You can change the **resolution** of the rendered image.
+	* You can get the **[SFML](https://www.sfml-dev.org/index.php)** **[View](https://www.sfml-dev.org/documentation/2.5.1/classsf_1_1View.php)** component.
