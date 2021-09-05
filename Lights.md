@@ -15,9 +15,19 @@ An **abstract class** that represents a light. *(see **[AmbientLight](https://gi
 
 	* You can get the type of the **light**.
 	* There are *setters* and *getters* for the **color** and the **intensity** of the **light**.
-
+<br><br>
 # AmbientLight
 
+A **derived class** from **[Light](https://github.com/angeluriot/Dimension3D/wiki/Lights#light)** that represents an **ambient light**.
+<br><br>
+* **Constructors :**
+
+	* You can **specify** the **color** and the intensity of the light.
+
+* **Functions :**
+
+	* All the **[Light](https://github.com/angeluriot/Dimension3D/wiki/Lights#light)** functions.
+<br><br>
 # DirectionalLight
 
 # PointLight
