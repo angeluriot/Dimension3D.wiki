@@ -22,7 +22,7 @@ A **derived class** from **[Light](https://github.com/angeluriot/Dimension3D/wik
 <br><br>
 * **Constructors :**
 
-	* You can **specify** the **color** and the intensity of the light.
+	* You can **specify** the **color** and the **intensity** of the **light**.
 
 * **Functions :**
 
@@ -30,4 +30,27 @@ A **derived class** from **[Light](https://github.com/angeluriot/Dimension3D/wik
 <br><br>
 # DirectionalLight
 
+A **derived class** from **[Light](https://github.com/angeluriot/Dimension3D/wiki/Lights#light)** that represents a **light** at an infinite distance shining in a certain direction. *(like the sun)*
+<br><br>
+* **Constructors :**
+
+	* You can **specify** the **direction**, the **color** and the **intensity** of the **light**.
+
+* **Functions :**
+
+	* All the **[Light](https://github.com/angeluriot/Dimension3D/wiki/Lights#light)** functions.
+	* You can get and set the **direction** of the **light**.
+<br><br>
 # PointLight
+
+A **derived class** from **[Light](https://github.com/angeluriot/Dimension3D/wiki/Lights#light)** that represents a **light** shining in all directions at a certain position.
+<br><br>
+* **Constructors :**
+
+	* You can **specify** the **position**, the **color** and the **intensity** of the **light**.
+
+* **Functions :**
+
+	* All the **[Light](https://github.com/angeluriot/Dimension3D/wiki/Lights#light)** functions.
+	* You can get and set the **position** of the **light**.
+<br><br>
