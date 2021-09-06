@@ -53,4 +53,3 @@ A **derived class** from **[Light](https://github.com/angeluriot/Dimension3D/wik
 
 	* All the **[Light](https://github.com/angeluriot/Dimension3D/wiki/Lights#light)** functions.
 	* You can get and set the **position** of the **light**.
-<br><br>
