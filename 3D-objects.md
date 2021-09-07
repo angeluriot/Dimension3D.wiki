@@ -42,6 +42,11 @@ This **class** represents a 3D model with all the data necessary for the correct
 	* Functions giving the size of each part of the mesh *(useful for OpenGL functions)*.
 	* A `clear` function that empty the mesh.
 	* Static functions working as constructors for the default shapes *(spheres, cones, cylinders...)*.
+
+* **Operators :**
+
+	* The `+` **operator** allows you to merge two **meshes**.
+	* The `*` **operator** allows you to apply a matrix to a **mesh**.
 <br><br>
 # Object
 
