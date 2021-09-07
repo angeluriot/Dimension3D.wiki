@@ -16,7 +16,7 @@ A **class** that represents an **OpenGL shader**, it is a program that runs on t
 * **Functions :**
 
 	* You can `load` an already created **shader**.
-	* You can get the OpenGL id.
+	* You can get the **OpenGL id**.
 	* You have to `bind` the **shader** before using it.
 	* You can send **uniform data** to the **shader**. *(need `bind`)*
 
@@ -25,8 +25,31 @@ A **class** that represents an **OpenGL shader**, it is a program that runs on t
 	* You have to `unbind` the **shaders** after using them.
 	* You can `add`, `remove` and `get` a shader from the static shaders container.
 <br><br>
-# FrameBuffer
-
 # Texture
 
+
+<br><br>
+
+<br><br>
+# FrameBuffer
+
+A **class** that represents a texture you can draw on. If binded, all the draw calls will affect the **frame buffer** instead of the screen.
+<br><br>
+* **Constructors :**
+
+	* You can specify the **width** and the **height** of the **frame buffer** textures.
+
+* **Functions :**
+
+	* You can initialize an already created frame buffer.
+	* You can get the **OpenGL id**.
+	* You can get and set the size of the **frame buffer** textures.
+	* You have to `bind` the **frame buffer** before using it.
+	* You can `clear` the textures. *(need `bind`)*
+
+* **Static functions :**
+
+	* You have to `unbind` the **frame buffer** after using them.
+	* You can `add`, `remove` and `get` a frame buffer from the static frame buffers container.
+<br><br>
 # VertexBuffer
