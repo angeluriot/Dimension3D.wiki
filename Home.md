@@ -41,10 +41,11 @@ Good luck!
 	* [FrameBuffer](https://github.com/angeluriot/Dimension3D/wiki/OpenGL-objects#framebuffer) *(class)*
 	* [Texture](https://github.com/angeluriot/Dimension3D/wiki/OpenGL-objects#texture) *(class)*
 	* [VertexBuffer](https://github.com/angeluriot/Dimension3D/wiki/OpenGL-objects#vertexbuffer) *(class)*
+	* [Other stuff](https://github.com/angeluriot/Dimension3D/wiki/OpenGL-objects#other-stuff)
 
 * **[Utils](https://github.com/angeluriot/Dimension3D/wiki/Utils)**
 	* [Color](https://github.com/angeluriot/Dimension3D/wiki/Utils#color) *(class)*
-	* [Utility functions](https://github.com/angeluriot/Dimension3D/wiki/Utils#utility-functions) *(functions)*
+	* [Other stuff](https://github.com/angeluriot/Dimension3D/wiki/Utils#other-stuff)
 
 * **[Vectors](https://github.com/angeluriot/Dimension3D/wiki/Vectors)**
 	* [Vector2](https://github.com/angeluriot/Dimension3D/wiki/Vectors#vector2) *(class)*
