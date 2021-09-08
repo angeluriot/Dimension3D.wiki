@@ -7,8 +7,8 @@ An **abstract class** that represents a 3D camera *(see **[OrthographicCamera](h
 * **Enums :**
 
 	* `Type` : The type of camera.
-		* `Orthographic` : A **camera** that use an **orthographic projection**. *(an object's size in the rendered image stays constant regardless of its distance from the camera)*
-		* `Perspective` : A **camera** that use a **perspective projection**. *(it looks like the view of an human eye or a real camera)*
+		* `Orthographic` **:** A **camera** that use an **orthographic projection**. *(an object's size in the rendered image stays constant regardless of its distance from the camera)*
+		* `Perspective` **:** A **camera** that use a **perspective projection**. *(it looks like the view of an human eye or a real camera)*
 
 * **Static variables :**
 
