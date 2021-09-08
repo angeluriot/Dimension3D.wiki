@@ -7,9 +7,9 @@ An **abstract class** that represents a light. *(see **[AmbientLight](https://gi
 * **Enums :**
 
 	* `Type` : The type of light.
-		* `Ambient` *(= `0`)*
-		* `Directional` *(= `1`)*
-		* `Point` *(= `2`)*
+		* `Ambient` **:** An ambient light. *(set at `0`)*
+		* `Directional` **:** A light at an infinite distance shining in a certain direction, like the sun. *(set at `1`)*
+		* `Point` **:** A light shining in all directions at a certain position. *(set at `2`)*
 
 * **Functions :**
 
