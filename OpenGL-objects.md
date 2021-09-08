@@ -27,9 +27,34 @@ A **class** that represents an **OpenGL shader**, it is a program that runs on t
 <br><br>
 # Texture
 
-
+A **class** that represents a image used to give texture to 3D models.
 <br><br>
+* **Enums :**
 
+	* `Warpping` : Tell how to handle texture coordinates outside of the image.
+		* `Repeat` **:** Repeat the image with the same orientation. *(set at `GL_REPEAT`)*
+		* `MirroredRepeat` **:** Repeat the image with a mirror effect. *(set at `GL_MIRRORED_REPEAT`)*
+		* `ClampToEdge` **:** Stretche pixels at the ends of the image. *(set at `GL_CLAMP_TO_EDGE`)*
+		* `ClampToBorder` **:** Just draw nothing. *(set at `GL_CLAMP_TO_BORDER`)*
+
+	* `Filtering` : Tell how to handle texture zoom.
+		* `Nearest` **:** Pixelate on zoom. *(set at `GL_NEAREST`)*
+		* `Linear` **:** Blur on zoom. *(set at `GL_LINEAR`)*
+
+* **Constructors :**
+
+	* You can specify the path to the image file, the way to handle texture zoom and the way to handle texture coordinates outside of the image.
+
+* **Functions :**
+
+	* You can `load` an already created **texture**.
+	* You can get the **OpenGL id** and the bind order.
+	* You have to `bind` the **texture** before using it.
+	* You have to `unbind` the **texture** after using it.
+
+* **Static functions :**
+
+	* You can `add`, `remove` and `get` a texture from the static textures container.
 <br><br>
 # FrameBuffer
 
