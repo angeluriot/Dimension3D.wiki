@@ -7,9 +7,9 @@ An **abstract class** allowing you to move a camera with the mouse *(see **[Orbi
 * **Enums :**
 
 	* `Type` : The type of controller.
-		* `Orbit`
-		* `Drag`
-		* `Fly`
+		* `Orbit` **:** A **controller** that allows you to move the camera around a target and zoom with the mouse.
+		* `Drag` **:** A **controller** that allows you to move the camera on a plan and zoom with the mouse. *(is the only one that affects 2D cameras)*
+		* `Fly` **:** A **controller** that allows you to move the camera with the mouse and the keyboard like a video game. *(click on the window to control and press escape to stop)*
 
 * **Functions :**
 
