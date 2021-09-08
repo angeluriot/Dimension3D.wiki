@@ -78,3 +78,41 @@ A **class** that represents a texture you can draw on. If binded, all the draw c
 	* You can `add`, `remove` and `get` a frame buffer from the static frame buffers container.
 <br><br>
 # VertexBuffer
+
+A **class** that represents an **OpenGL vertex buffer object** and an **OpenGL vertex array object**, it is made to send **mesh data** to the **shader** *(it needs to be binded before use and unbinded after)*.
+<br><br>
+* **Constructors :**
+
+	* You can specify the **shader**, the **mesh** and the **data type** to send.
+
+* **Functions :**
+
+	* You can send a **mesh** to the **shader**.
+	* You can get and set its **shader**.
+	* You can get its number of vertices.
+	* You have to `bind` the **vertex buffer** before using it.
+	* You can draw the **mesh** to screen. *(need `bind`)*
+
+* **Static functions :**
+
+	* You have to `unbind` the **frame buffer** after using them.
+<br><br>
+# Other stuff
+
+* **Enums :**
+
+	* `DataType` : The type of data to send *(you can use the* `|` *operator)*.
+		* `Positions` **:** The position data. *(set at `0b001`)*
+		* `Normals` **:** The normals data. *(set at `0b010`)*
+		* `TexCoords` **:** The texture coordinates data. *(set at `0b100`)*
+		* `All` **:** All the data. *(set at `0b111`)*
+
+	* `DrawType` : The way to draw a 3D object.
+		* `Default` **:** The default way. *(set at `0x0015`)*
+		* `Points` **:** With points. *(set at `GL_POINTS`)*
+		* `Lines` **:** With lines. *(set at `GL_LINES`)*
+		* `Triangles` **:** With triangles. *(set at `GL_TRIANGLES`)*
+
+* **Operators :**
+
+	* Binary operators for **DataType**.
