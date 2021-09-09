@@ -114,7 +114,7 @@ int main()
     dim::Scene::get(name).set_controller(dim::OrbitController());
 
     // Add lights (not necessarily, you are not forced to use lights)
-    dim::Scene::get(name).add_light(dim::DirectionalLight(dim::Vector3(-1.f, -1.f, -1.f), dim::Color(1.f, 1.f, 1.f)));
+    dim::Scene::get(name).add_light(dim::DirectionalLight(dim::Vector3(-1.f, -1.f, -1.f)));
 
     // Main loop
     while (dim::Window::running)
