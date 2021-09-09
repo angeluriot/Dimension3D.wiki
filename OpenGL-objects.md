@@ -96,10 +96,8 @@ A **class** that represents an **OpenGL vertex buffer object** and an **OpenGL v
 * **Static functions :**
 
 	* You have to `unbind` the **frame buffer** after using them.
-<br><br>
-# Other stuff
 
-* **Enums :**
+* **External enums :**
 
 	* `DataType` : The type of data to send *(you can use the* `|` *operator)*.
 		* `Positions` **:** The position data. *(set at `0b001`)*
@@ -112,7 +110,3 @@ A **class** that represents an **OpenGL vertex buffer object** and an **OpenGL v
 		* `Points` **:** With points. *(set at `GL_POINTS`)*
 		* `Lines` **:** With lines. *(set at `GL_LINES`)*
 		* `Triangles` **:** With triangles. *(set at `GL_TRIANGLES`)*
-
-* **Operators :**
-
-	* Binary operators for **DataType**.
