@@ -103,15 +103,18 @@ To work correctly, your **main.cpp** code must keep this structure :
 
 int main()
 {
-    // Open the main window
+    // Open the main window and initialize the libraries
     dim::Window::open(name, width, height, icon_path = "");
 
     // Create the scenes (not necessarily, you can directly draw on the main window)
     dim::Scene::add(name);
 
-    // Camera (not necessarily, you are not forced to use a camera or a controller)
+    // Cameras and controllers (not necessarily, you are not forced to use a camera or a controller)
     dim::Scene::get(name).set_camera(dim::PerspectiveCamera());
     dim::Scene::get(name).set_controller(dim::OrbitController());
+
+    // Add lights (not necessarily, you are not forced to use lights)
+    dim::Scene::get(name).add_light(dim::DirectionalLight(dim::Vector3(-1.f, -1.f, -1.f), dim::Color(1.f, 1.f, 1.f)));
 
     // Main loop
     while (dim::Window::running)
@@ -124,7 +127,7 @@ int main()
             dim::Scene::check_all_events(sf_event);
         }
 
-        // Clear
+        // Clear the screen
         dim::Window::clear();
         dim::Scene::clear_all();
 
@@ -136,18 +139,17 @@ int main()
         dim::Window::draw(...);
         dim::Scene::get(name).draw(...);
 
-        // Display scenes
+        // Display the scenes to the window
         dim::Scene::display_all();
 
         // ImGui stuff
 
-        // Display window
+        // Display the window to the screen
         dim::Window::display();
     }
 
-    // Close the main window
+    // Close the main window and shut down the libraries
     dim::Window::close();
-
     return EXIT_SUCCESS;
 }
 ```
