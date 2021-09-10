@@ -11,6 +11,10 @@ An **abstract class** allowing you to move a camera with the mouse *(see **[Orbi
 		* `Drag` **:** A **controller** that allows you to move the camera on a plan and zoom with the mouse. *(is the only one that affects 2D cameras)*
 		* `Fly` **:** A **controller** that allows you to move the camera with the mouse and the keyboard like a video game. *(click on the window to control and press escape to stop)*
 
+	* `Action` : The type of action a controller can apply to the camera.
+		* `Look` **:** Change the direction of the camera.
+		* `Move` **:** Change the position of the camera.
+
 * **Functions :**
 
 	* You can get the type of the **controller**.
