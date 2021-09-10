@@ -14,6 +14,7 @@ An **abstract class** allowing you to move a camera with the mouse *(see **[Orbi
 	* `Action` : The type of action a controller can apply to the camera.
 		* `Look` **:** Change the direction of the camera.
 		* `Move` **:** Change the position of the camera.
+		* `All` **:** Change the direction and the position of the camera.
 
 * **Functions :**
 
