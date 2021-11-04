@@ -41,12 +41,26 @@ A **class** that represents a image used to give texture to 3D models.
 		* `Nearest` **:** Pixelate on zoom. *(set at `GL_NEAREST`)*
 		* `Linear` **:** Blur on zoom. *(set at `GL_LINEAR`)*
 
+	* `Type` : The type of the texture pixels.
+		* `RGB` **:** RGB int colors. *(set at `GL_RGB`)*
+		* `RGBA` **:** RGBA int colors. *(set at `GL_RGBA`)*
+		* `RGB_16f` **:** Vector3 float16 values. *(set at `GL_RGB16F`)*
+		* `RGBA_16f` **:** Vector4 float16 values. *(set at `GL_RGBA16F`)*
+		* `RGB_32f` **:** Vector3 float32 values. *(set at `GL_RGB32F`)*
+		* `RGBA_32f` **:** Vector4 float32 values. *(set at `GL_RGBA32F`)*
+
+	* `Permissions` : The permissions of the compute shader using the texture image.
+		* `Read` **:** Allow access to read the texture. *(set at `GL_READ_ONLY`)*
+		* `Write` **:** Allow access to write on the texture. *(set at `GL_WRITE_ONLY`)*
+		* `All` **:** Allow both access. *(set at `GL_READ_WRITE`)*
+
 * **Constructors :**
 
 	* You can specify the path to the image file, the way to handle texture zoom and the way to handle texture coordinates outside of the image.
 
 * **Functions :**
 
+	* You can create an empty **texture** with a given size.
 	* You can `load` an already created **texture**.
 	* You can get the **OpenGL id** and the bind order.
 	* You have to `bind` the **texture** before using it.
